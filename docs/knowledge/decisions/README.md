@@ -42,6 +42,7 @@ records, not new decisions, and any rationale without evidence is marked
 | [ADR-0014](ADR-0014-single-self-contained-html-report.md) | Single self-contained, offline HTML report as the only output | Accepted (retroactive, recorded 2026-10-07) | FR-013, FR-014, NFR-003, NFR-004, NFR-020 | One HTML file with embedded data, CSS, and JS. No server and no network. Original rationale is `OPEN`. | this PR (decision since `cbc0c24`, refined `64bbc1c`) |
 | [ADR-0015](ADR-0015-directory-bundle-input-model.md) | Directory-tree bundle input with filename-based discovery | Accepted (retroactive, recorded 2026-10-07) | FR-001, FR-002, FR-003, NFR-004, NFR-005 | One local directory, recursive walk, basename-only discovery and typing, instance from the first directory, read-only. | this PR (decision since `cbc0c24`, refined `de88717`) |
 | [ADR-0016](ADR-0016-tag-triggered-release-workflow.md) | Tag-triggered cross-platform release workflow | Accepted (retroactive, recorded 2026-10-07) | NFR-001, NFR-002, NFR-016 | A `v*` tag push runs validation, cross-compiles six static targets, and publishes a GitHub Release with checksums. | this PR (decision since `5a97f17`, refined `319145c`, `cef5e20`) |
+| [ADR-0017](ADR-0017-probe-alpha.md) | Probe-only throwaway (alpha) | Proposed (throwaway #22 probe; do not merge to main) | — | Alpha branch of the 2026-12-04 PR-train probe. | probe only |
 
 ## Coverage notes
 
