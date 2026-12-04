@@ -44,6 +44,7 @@ records, not new decisions, and any rationale without evidence is marked
 | [ADR-0016](ADR-0016-tag-triggered-release-workflow.md) | Tag-triggered cross-platform release workflow | Accepted (retroactive, recorded 2026-10-07) | NFR-001, NFR-002, NFR-016 | A `v*` tag push runs validation, cross-compiles six static targets, and publishes a GitHub Release with checksums. | this PR (decision since `5a97f17`, refined `319145c`, `cef5e20`) |
 | [ADR-0017](ADR-0017-probe-alpha.md) | Probe-only throwaway (alpha) | Proposed (throwaway #22 probe; do not merge to main) | — | Alpha branch of the 2026-12-04 PR-train probe. | probe only |
 | [ADR-0018](ADR-0018-probe-beta.md) | Probe-only throwaway (beta) | Proposed (throwaway #22 probe; do not merge to main) | — | Beta branch of the 2026-12-04 PR-train probe, renumbered from colliding ADR-0017. | probe only |
+| [ADR-0019](ADR-0019-probe-gamma.md) | Probe-only throwaway (gamma) | Proposed (throwaway #22 probe; do not merge to main) | — | Gamma branch of the 2026-12-04 PR-train probe, renumbered from colliding ADR-0017. | probe only |
 
 ## Coverage notes
 
