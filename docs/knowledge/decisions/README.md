@@ -3,7 +3,7 @@ id: logify-decisions-index
 type: index
 status: active
 owner: grok-bot
-updated: 2026-10-07
+updated: 2026-12-04
 ---
 
 # Architecture decision records (ADR index)
@@ -38,10 +38,10 @@ records, not new decisions, and any rationale without evidence is marked
 | [ADR-0010](ADR-0010-cli-compatibility.md) | Backward-compatible CLI evolution | Accepted | NFR-016, NFR-011 | SemVer flag-compatibility policy, the public flag surface, and `-version` with release-tag ldflags injection. | `0ca7be7` (#17) |
 | [ADR-0011](ADR-0011-accessible-report-checks.md) | Stdlib accessibility checks and explicit report labels | Accepted | NFR-013, NFR-021, NFR-003 | Explicit labels, severity as text, a contrast fix, a stdlib a11y checker in CI, and 25-card issue paging. | `273293d` (#19) |
 | [ADR-0012](ADR-0012-scale-benchmark.md) | Generated scale fixture and online merge | Accepted | NFR-009, NFR-008, FR-010, FR-012 | Generated (not committed) 1 GiB fixture, online dedup while scanning, and a CI smoke bench. | `0423728` (#18) |
-| [ADR-0013](ADR-0013-stdlib-only-go-executable.md) | Dependency-free, standard-library-only Go executable | Accepted (retroactive, recorded 2026-10-07) | NFR-001, NFR-002 | The shipped binary uses only the Go stdlib, and `go.mod` has no requires. Original rationale is `OPEN`. | this PR (decision since `cbc0c24`) |
-| [ADR-0014](ADR-0014-single-self-contained-html-report.md) | Single self-contained, offline HTML report as the only output | Accepted (retroactive, recorded 2026-10-07) | FR-013, FR-014, NFR-003, NFR-004, NFR-020 | One HTML file with embedded data, CSS, and JS. No server and no network. Original rationale is `OPEN`. | this PR (decision since `cbc0c24`, refined `64bbc1c`) |
-| [ADR-0015](ADR-0015-directory-bundle-input-model.md) | Directory-tree bundle input with filename-based discovery | Accepted (retroactive, recorded 2026-10-07) | FR-001, FR-002, FR-003, NFR-004, NFR-005 | One local directory, recursive walk, basename-only discovery and typing, instance from the first directory, read-only. | this PR (decision since `cbc0c24`, refined `de88717`) |
-| [ADR-0016](ADR-0016-tag-triggered-release-workflow.md) | Tag-triggered cross-platform release workflow | Accepted (retroactive, recorded 2026-10-07) | NFR-001, NFR-002, NFR-016 | A `v*` tag push runs validation, cross-compiles six static targets, and publishes a GitHub Release with checksums. | this PR (decision since `5a97f17`, refined `319145c`, `cef5e20`) |
+| [ADR-0013](ADR-0013-stdlib-only-go-executable.md) | Dependency-free, standard-library-only Go executable | Accepted (retroactive, recorded 2026-10-07) | NFR-001, NFR-002 | The shipped binary uses only the Go stdlib, and `go.mod` has no requires. Original rationale is `OPEN`. | `756ad3a` (#28) (decision since `cbc0c24`) |
+| [ADR-0014](ADR-0014-single-self-contained-html-report.md) | Single self-contained, offline HTML report as the only output | Accepted (retroactive, recorded 2026-10-07) | FR-013, FR-014, NFR-003, NFR-004, NFR-020 | One HTML file with embedded data, CSS, and JS. No server and no network. Original rationale is `OPEN`. | `756ad3a` (#28) (decision since `cbc0c24`, refined `64bbc1c`) |
+| [ADR-0015](ADR-0015-directory-bundle-input-model.md) | Directory-tree bundle input with filename-based discovery | Accepted (retroactive, recorded 2026-10-07) | FR-001, FR-002, FR-003, NFR-004, NFR-005 | One local directory, recursive walk, basename-only discovery and typing, instance from the first directory, read-only. | `756ad3a` (#28) (decision since `cbc0c24`, refined `de88717`) |
+| [ADR-0016](ADR-0016-tag-triggered-release-workflow.md) | Tag-triggered cross-platform release workflow | Accepted (retroactive, recorded 2026-10-07) | NFR-001, NFR-002, NFR-016 | A `v*` tag push runs validation, cross-compiles six static targets, and publishes a GitHub Release with checksums. | `756ad3a` (#28) (decision since `5a97f17`, refined `319145c`, `cef5e20`) |
 
 ## Coverage notes
 
