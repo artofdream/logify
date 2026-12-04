@@ -72,6 +72,15 @@ func TestWriteSelfContained(t *testing.T) {
 	if !strings.Contains(s, "max-width: 1400px") {
 		t.Fatal("report CSS is missing NFR-012 max-width container")
 	}
+	if !strings.Contains(s, `name="viewport"`) || !strings.Contains(s, "width=device-width") {
+		t.Fatal("report is missing NFR-012 viewport meta tag")
+	}
+	if !strings.Contains(s, ".link-picker .field") || !strings.Contains(s, "select { width: 100%; }") {
+		t.Fatal("report CSS is missing NFR-012 select/link-picker overflow constraints")
+	}
+	if !strings.Contains(s, "overflow-wrap: anywhere") {
+		t.Fatal("report CSS is missing NFR-012 overflow-wrap for long tokens")
+	}
 }
 
 func TestWriteEmptySlicesAreJSONArrays(t *testing.T) {
