@@ -4,7 +4,7 @@ type: decision
 status: accepted
 owner: grok-bot
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-12-04
 requirements: [FR-001, FR-002, FR-003, NFR-004, NFR-005]
 supersedes: []
 ---
@@ -92,7 +92,9 @@ surface is covered by ADR-0010 (NFR-016).
   are already `.gz` are streamed (ADR-0009).
 - Bundles whose layout does not put one instance per top-level directory get
   misleading instance labels (for example all `root`, or a date folder
-  treated as an instance). This limit is not documented in the README.
+  treated as an instance). The first-directory rule itself is documented in
+  the README Behavior section. The misleading-label pitfall is not called
+  out under Current limits.
 - Logs with non-conventional names are silently skipped. They show up only as
   missing data, not as a warning, because FR-002 AC3 says ignored files do not
   fail analysis.
