@@ -153,6 +153,32 @@
 - **Status:** Implemented
 - **Acceptance criteria:** Timeline content remains readable without horizontal
   page scrolling at desktop and narrow/mobile viewport widths.
+- **Evidence:**
+  1. Generated report CSS uses a `max-width: 1400px` main container, stacks
+     `.event` / `.controls` / `.warning` / `.meta-grid` to one column at
+     `max-width: 800px`, constrains native `<select>` and `.link-picker`
+     with `width: 100%`, `min-width: 0`, and `max-width: 100%`, and sets
+     `overflow-wrap: anywhere` on `body` and `.feedback` so long issue IDs
+     and native select option labels cannot widen the page. The document
+     includes `<meta name="viewport" content="width=device-width,initial-scale=1">`.
+     Source contract: `TestWriteSelfContained` in
+     `internal/report/report_test.go`.
+  2. Chrome headless probe on 2026-12-04 (Europe/Berlin) at 375x812 and
+     1280x800 against `testdata/case`, `testdata/correlate`, and
+     `testdata/rotated` (Tomcat and Apache). After these constraints,
+     `document.documentElement.scrollWidth` equals `clientWidth` on the
+     timeline (including an open issue-link picker), issue queue, and
+     correlation groups.
+- **Notes:** This status is a generated-report plus lab browser probe, not a
+  physical-device or assistive-technology run. Before the CSS constraints,
+  opening "Link to existing issue" sized the native `<select>` to
+  `title + (issue id)` and caused horizontal page scrolling (375: 1066px
+  scrollWidth; 1280: 1536px). A due-date status line that embeds the same
+  issue id also overflowed the issue queue at 375px until `overflow-wrap`
+  was applied. The overdue-only checkbox is 24x24 (WCAG 2.5.8 minimum).
+  Several text buttons remain about 41px tall: above the 24px minimum,
+  slightly under the 44px AAA target; that residual is not part of this
+  NFR's acceptance criteria.
 
 ### NFR-013 — Accessible report interaction
 
