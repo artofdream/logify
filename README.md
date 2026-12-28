@@ -1,5 +1,7 @@
 # Logify
 
+**One-page overview:** [Logify, on one page](docs/one-pager.md)
+
 Logify is a dependency-free Go command-line tool that recursively scans mixed Tomcat/Java and Apache HTTPD log bundles and produces one self-contained interactive HTML incident timeline.
 
 Development follows a documentation-first process. The canonical [functional
